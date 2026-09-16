@@ -1,0 +1,59 @@
+{
+	"/Game/Pal/Blueprint/Character/Monster/PalActorBP/KingWhale/BP_KingWhale_BOSS.BP_KingWhale_BOSS_C": {
+        "Mesh": {
+            "RelativeScale3D": {
+				"X": 2.0,
+				"Y": 2.0,
+				"Z": 2.0
+                               }
+                }
+	},
+	"/Game/Pal/Blueprint/Character/Monster/PalActorBP/KingWhale/BP_KingWhale_BOSS_otomo.BP_KingWhale_BOSS_otomo_C": {
+			"Mesh": {
+				"RelativeLocation": {
+					"X": 0.0,
+					"Y": 0.0,
+					"Z": 0.0
+								},
+				"RelativeScale3D": {
+					"X": 1.0,
+					"Y": 1.0,
+					"Z": 1.0
+								}
+                                    },
+		"PalFlyMeshHeightCtrl":{
+			"FlingAdditionalHeight": 1200.0,
+			"bEnableHoverCapsule": true,
+			"bDisableRideLanding": true,
+			"FlyingCapsuleHalfHeight": 500.0,
+			"FlyingCapsuleRadius": 500.0,
+			"HoverExtendInterpTime": 1.0,
+			"bDebugHoverCapsuleLog": true
+						},
+		"StaticCharacterParameterComponent":{
+			"MeshCapsuleHalfHeight": 500.0,
+			"MeshCapsuleRadius": 500.0,
+			"MeshRelativeLocation": {
+				"X": 0.0,
+				"Y": 0.0,
+				"Z": 0.0
+								},
+			"PettingSize": "EPalPettingSizeType::Large",
+			"PettingDistance": 1500.0
+	  },
+		"CameraBoom":{
+      "FlyCameraArmLength": 8000.0,
+      "FlyCameraOffset": {
+        "X": 1800.0,
+        "Y": 0.0,
+        "Z": 1000.0
+      },
+      "FlyAimCameraArmLength": 3000.0,
+      "FlyAimCameraOffset": {
+        "X": 1200.0,
+        "Y": 200.0,
+        "Z": 1000.0
+      }
+							}
+	}
+}
