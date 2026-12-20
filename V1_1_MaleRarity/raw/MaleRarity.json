@@ -10,40 +10,40 @@
         "MaleProbability": 0
       },
       "RAID_KingBahamut_Dragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "RAID_KingBahamut_Dragon_2": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GYM_WorldTreeDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GYM_WorldTreeDragon_2": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GYM_BlackGriffon": {
-        "MaleProbability": 100
+        "MaleProbability": 5
       },
       "GYM_ElecPanda": {
         "MaleProbability": 0
       },
       "GYM_Horus": {
-        "MaleProbability": 100
+        "MaleProbability": 5
       },
       "GYM_LilyQueen": {
         "MaleProbability": 0
       },
       "GYM_ThunderDragonMan": {
-        "MaleProbability": 100
+        "MaleProbability": 5
       },
       "GYM_MoonQueen": {
         "MaleProbability": 0
       },
       "GYM_SnowTigerBeastman": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GYM_BlueSkyDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GYM_ElecPanda_2": {
         "MaleProbability": 0
@@ -52,16 +52,16 @@
         "MaleProbability": 0
       },
       "GYM_ThunderDragonMan_2": {
-        "MaleProbability": 100
+        "MaleProbability": 5
       },
       "GYM_Horus_2": {
-        "MaleProbability": 100
+        "MaleProbability": 5
       },
       "GYM_BlackGriffon_2": {
-        "MaleProbability": 100
+        "MaleProbability": 5
       },
       "GYM_BlackGriffon_2_Avatar": {
-        "MaleProbability": 100
+        "MaleProbability": 5
       },
       "GYM_MoonQueen_2": {
         "MaleProbability": 0
@@ -70,2143 +70,2152 @@
         "MaleProbability": 0
       },
       "GYM_SnowTigerBeastman_2": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GYM_BlueSkyDragon_2": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BadCatgirl": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BlueberryFairy": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Alpaca": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_AmaterasuWolf": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Boss_Anubis": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_BadCatgirl": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Baphomet": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Baphomet_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Bastet": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Bastet_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_BeardedDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_BerryGoat": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_BirdDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_BirdDragon_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_BlackCentaur": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_BlackFurDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_BlackGriffon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_BlackMetalDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_BlueberryFairy": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_BlueDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_BluePlatypus": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Boar": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_BrownRabbit": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_CaptainPenguin": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Carbunclo": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_CatBat": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_CatMage": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_CatMage_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_CatVampire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_ChickenPal": {
-        "MaleProbability": 95
+        "MaleProbability": 5
+      },
+      "BOSS_ChickenPal_Gold": {
+        "MaleProbability": 5
       },
       "BOSS_ColorfulBird": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_CowPal": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_CuteButterfly": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_CuteFox": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_CuteMole": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_DarkCrow": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_DarkMutant": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_DarkScorpion": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_DarkScorpion_Ground": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Deer": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Deer_Ground": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_DreamDemon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_DrillGame": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Eagle": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_ElecCat": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_ElecLion": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_ElecPanda": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_FairyDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_FairyDragon_Water": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_FengyunDeeper": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_FireKirin": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_FireKirin_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_FlameBambi": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_FlameBuffalo": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_FlowerDinosaur": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_FlowerDinosaur_Electric": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_FlowerDoll": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_FlowerDoll_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_FlowerRabbit": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_FlyingManta": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_FoxMage": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_FoxMage_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Ganesha": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Garm": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_GhostBeast": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_GoldenHorse": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Gorilla": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Gorilla_Ground": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_GrassDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_GrassMammoth": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_GrassMammoth_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_GrassPanda": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_GrassPanda_Electric": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_GrassRabbitMan": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_HadesBird": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_HadesBird_Electric": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_HawkBird": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Hedgehog": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Hedgehog_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_HerculesBeetle": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_HerculesBeetle_Ground": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Horus": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_IceDeer": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_IceFox": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_IceHorse": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_IceHorse_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_JetDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Kelpie": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Kelpie_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_KingAlpaca": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_KingAlpaca_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_KingBahamut": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_KingBahamut_Dragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Kirin": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Kirin_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Kitsunebi": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_LavaGirl": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_LazyCatfish": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_LazyDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_LazyDragon_Electric": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_LilyQueen": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_LilyQueen_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_LittleBriarRose": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_LizardMan": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_LizardMan_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Manticore": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Manticore_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Monkey": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Monkey_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Monkey_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_MopBaby": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_MopKing": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Mutant": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_NaughtyCat": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_NegativeKoala": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_NegativeOctopus": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_NightFox": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Penguin": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_PinkCat": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_PinkKangaroo": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_PinkLizard": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_PinkRabbit": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_PlantSlime": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_PlantSlime_Flower": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_QueenBee": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_RaijinDaughter": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_RedArmorBird": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_RobinHood": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_RobinHood_Ground": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Ronin": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Ronin_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_SaintCentaur": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_SakuraSaurus": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_SakuraSaurus_Water": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Serpent": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Serpent_Ground": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_SharkKid": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_SharkKid_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_SheepBall": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_SkyDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_SkyDragon_Grass": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_SoldierBee": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Suzaku": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Suzaku_Water": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_SweetsSheep": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_SweetsSheep_Ground": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_TentacleTurtle": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_ThunderBird": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_ThunderBird_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_ThunderDog": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_ThunderDog_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_ThunderDragonMan": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Umihebi": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Umihebi_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_VioletFairy": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_VolcanicMonster": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_VolcanicMonster_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_WaterLizard": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_WeaselDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_WeaselDragon_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Werewolf": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_WhiteMoth": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_WhiteMoth_Neutral": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_WhiteTiger": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_WindChimes": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_WindChimes_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_WizardOwl": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_WoolFox": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Yeti": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Yeti_Grass": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_NightLady": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_NightLady_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_MoonQueen": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_KendoFrog": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_LeafPrincess": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_MushroomDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_MushroomDragon_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_SmallArmadillo": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_FeatherOstrich": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_ScorpionMan": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_ScorpionMan_Electric": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_WingGolem": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_WingGolem_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_CandleGhost": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_GuardianDog": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_SifuDog": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_MimicDog": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_DarkAlien": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_WhiteAlienDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_VolcanoDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_VolcanoDragon_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_DarkMechaDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_GhostRabbit": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_GhostRabbit_Grass": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_NightBlueHorse": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_NightBlueHorse_Neutral": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_WhiteShieldDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_BlackPuppy": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_BlackPuppy_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_WhiteDeer": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_WhiteDeer_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_KingWhale": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_MysteryMask": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_HoodGhost": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Sekhmet": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_ElecLizard": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_GrimGirl": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_PurpleSpider": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_BlueThunderHorse": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_RockBeast": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_RockBeast_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_OctopusGirl": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_OctopusGirl_Neutral": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_IceNarwhal": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_JellyfishFairy": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_BerryGoat_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Kitsunebi_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_RaijinDaughter_Water": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_SnowTigerBeastman": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Werewolf_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_WhiteTiger_Ground": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Horus_Water": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_FengyunDeeper_Electric": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_AmaterasuWolf_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_PinkRabbit_Grass": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_SnakeGirl": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_GhostAnglerfish": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_IceWitch": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_ClownRabbit": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_LegendDeer": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_LeafMomonga": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_SmallYeti": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_IceCrocodile": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_CactusDoll": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_CactusDoll_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_MushroomLady": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_StuffedShark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_FoxExorcist": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_IceSeal": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_IceSeal_Ground": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_CloverFairy": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_ElecPomeranian": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_GhostBlackCat": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_ThiefBird": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_OniGhostGirl": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_KingCrab": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Plesiosaur": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_TropicalOstrich": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_GrassGolem": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_GrassGolem_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_SnowPeafowl": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_CubeTurtle": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_CubeTurtle_Neutral": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_LongCat": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_JellyfishGhost": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_ThunderFluffyBird": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_MoonChild": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_SamuraiDog": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_PoseidonOrca": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_SwordCutlassfish": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_SwordCutlassfish_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_NegativeOctopus_Neutral": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Penguin_Electric": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_CaptainPenguin_Black": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_FlyingManta_Thunder": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_BluePlatypus_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_LazyCatfish_Gold": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_TentacleTurtle_Ground": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_KendoFrog_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_BlueDragon_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_IceNarwhal_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_GhostAnglerfish_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_StuffedShark_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_MummyPal": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_KingSunfish": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_KingSunfish_Thunder": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_MonochromeQueen": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_ElecSnail": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_ElecSnail_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_ElecSnail_Ground": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_LanternButler": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_SumoDog": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_VenusFlytrap": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_StrawHatCat": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_CandleWitch": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_FluffyBird": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_FrozenBear": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_DandelionGirl": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_VolcanicTurtle": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_ClioneTwins": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_DarkFlameFox": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_IceVeilDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_RedFlowerBird": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_LotusDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_BlueSkyDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_BlueWoolRabbit": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_PandaGirl": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_GrassMinotaur": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_GrassMinotaur_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_MonochromeMushroom": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_SleeveRabbit": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_MedjedBird": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Mothman": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_GhostDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_GhostDragon_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_FlowerPrince": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_WorldTreeDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_KabukiMan": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_DomeArmorDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_RockCheetah": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_ArmorWoodlouse": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_MexicanSalamander": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_LeafBird": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_CuteOrca": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_SnakeQueen": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BrownRabbit": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "ElecLion": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GoldenHorse": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PinkKangaroo": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "TentacleTurtle": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "TentacleTurtle_Ground": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BeardedDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "WaterLizard": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GrassDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Anubis": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Baphomet": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Baphomet_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Bastet": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Bastet_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Boar": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Carbunclo": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "ColorfulBird": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Deer": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Deer_Ground": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "DrillGame": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Eagle": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "ElecPanda": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Ganesha": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Garm": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Gorilla": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Gorilla_Ground": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Hedgehog": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Hedgehog_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Kirin": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Kirin_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Kitsunebi": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "LittleBriarRose": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Mutant": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Penguin": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Penguin_Electric": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "RaijinDaughter": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SharkKid": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SharkKid_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SheepBall": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Umihebi": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Umihebi_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Werewolf": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "WindChimes": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "WindChimes_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Suzaku": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Suzaku_Water": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "FireKirin": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "FireKirin_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "FairyDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "FairyDragon_Water": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SweetsSheep": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SweetsSheep_Ground": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "WhiteTiger": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Alpaca": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Serpent": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Serpent_Ground": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "DarkCrow": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BlueDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BlueDragon_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PinkCat": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "NegativeKoala": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "FengyunDeeper": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "VolcanicMonster": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "VolcanicMonster_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GhostBeast": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "RobinHood": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "RobinHood_Ground": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "LazyDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "LazyDragon_Electric": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "AmaterasuWolf": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "LizardMan": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "LizardMan_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BluePlatypus": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BluePlatypus_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BlackFurDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BirdDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BirdDragon_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "ChickenPal": {
-        "MaleProbability": 95
+        "MaleProbability": 5
+      },
+      "ChickenPal_Gold": {
+        "MaleProbability": 5
       },
       "FlowerDinosaur": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "FlowerDinosaur_Electric": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "ElecCat": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "IceHorse": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "IceHorse_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GrassMammoth": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GrassMammoth_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "CatVampire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SakuraSaurus": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SakuraSaurus_Water": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Horus": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "KingBahamut": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "KingBahamut_Dragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BerryGoat": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "IceDeer": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BlackGriffon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "WhiteMoth": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "WhiteMoth_Neutral": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "CuteFox": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "FoxMage": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "FoxMage_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PinkLizard": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "WizardOwl": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Kelpie": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Kelpie_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "NegativeOctopus": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "NegativeOctopus_Neutral": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "CowPal": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Yeti": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Yeti_Grass": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "VioletFairy": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "HawkBird": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "FlowerRabbit": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "LilyQueen": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "LilyQueen_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "QueenBee": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SoldierBee": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "CatBat": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GrassPanda": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GrassPanda_Electric": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "FlameBuffalo": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "ThunderDog": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "ThunderDog_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "CuteMole": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BlackMetalDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GrassRabbitMan": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "IceFox": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "JetDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "DreamDemon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Monkey": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Monkey_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Monkey_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Manticore": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Manticore_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "KingAlpaca": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "KingAlpaca_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PlantSlime": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PlantSlime_Flower": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "DarkMutant": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "MopBaby": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "MopKing": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "CatMage": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "CatMage_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PinkRabbit": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "ThunderBird": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "ThunderBird_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "HerculesBeetle": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "HerculesBeetle_Ground": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SaintCentaur": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "NightFox": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "CaptainPenguin": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "CaptainPenguin_Black": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "WeaselDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "WeaselDragon_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SkyDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SkyDragon_Grass": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "HadesBird": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "HadesBird_Electric": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "RedArmorBird": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Ronin": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Ronin_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "FlyingManta": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "FlyingManta_Thunder": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BlackCentaur": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "FlowerDoll": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "FlowerDoll_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "NaughtyCat": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "CuteButterfly": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "DarkScorpion": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "DarkScorpion_Ground": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "ThunderDragonMan": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "WoolFox": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "LazyCatfish": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "LazyCatfish_Gold": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "LavaGirl": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "FlameBambi": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "NightLady": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "NightLady_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "MoonQueen": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "KendoFrog": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "KendoFrog_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "LeafPrincess": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "MushroomDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "MushroomDragon_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SmallArmadillo": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "CandleGhost": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "ScorpionMan": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "ScorpionMan_Electric": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "WingGolem": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "WingGolem_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GuardianDog": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SifuDog": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "FeatherOstrich": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "MimicDog": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "DarkAlien": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "WhiteAlienDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "VolcanoDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "VolcanoDragon_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "DarkMechaDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GhostRabbit": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GhostRabbit_Grass": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "NightBlueHorse": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "NightBlueHorse_Neutral": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "WhiteShieldDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BlackPuppy": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BlackPuppy_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "WhiteDeer": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "WhiteDeer_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "KingWhale": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "MysteryMask": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "HoodGhost": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Sekhmet": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "ElecLizard": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GrimGirl": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PurpleSpider": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BlueThunderHorse": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "RockBeast": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "RockBeast_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "OctopusGirl": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "OctopusGirl_Neutral": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "IceNarwhal": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "IceNarwhal_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "JellyfishFairy": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SUMMON_DarkAlien": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SUMMON_DarkAlien_MAX": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SUMMON_WhiteAlienDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SUMMON_WhiteAlienDragon_MAX": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_AmaterasuWolf": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_BirdDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_DrillGame": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_FairyDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_FeatherOstrich": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_FlowerDinosaur": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_Garm": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_GhostBeast": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_GoldenHorse": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_Gorilla": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_GrassPanda": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_GrimGirl": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_Horus_Water": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_LazyDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_Manticore_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_MushroomDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_MysteryMask": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_NightBlueHorse": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_PinkLizard": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_PurpleSpider": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_RedArmorBird": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_ScorpionMan": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_SifuDog": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_ThunderDog": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_Umihebi_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_VolcanicMonster_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_Werewolf_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_WhiteTiger_Ground": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_Yeti": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_HadesBird_Electric": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_Ronin_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_CandleGhost": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_Baphomet_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_VolcanoDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_MummyPal": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_Suzaku": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_GrassMammoth_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_RedFlowerBird": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_GrassMinotaur_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_PandaGirl": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_DarkScorpion": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_SnakeGirl": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_MonochromeQueen": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "RAID_DarkMechaDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "RAID_DarkMechaDragon_2": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Kitsunebi_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BerryGoat_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PinkRabbit_Grass": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Werewolf_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "AmaterasuWolf_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "RaijinDaughter_Water": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "WhiteTiger_Ground": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "FengyunDeeper_Electric": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Horus_Water": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SnowTigerBeastman": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "WingGolem_Oilrig": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "DarkAlien_Oilrig": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Horus_Oilrig": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Baphomet_Dark_Oilrig": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "HadesBird_Oilrig": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "LizardMan_Oilrig": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SnakeGirl": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GhostAnglerfish": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GhostAnglerfish_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "IceWitch": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "ClownRabbit": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "LegendDeer": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "LeafMomonga": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SmallYeti": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "IceCrocodile": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "CactusDoll": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "CactusDoll_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "MushroomLady": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "StuffedShark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "StuffedShark_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "FoxExorcist": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "IceSeal": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "IceSeal_Ground": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "CloverFairy": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "ElecPomeranian": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GhostBlackCat": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "ThiefBird": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "OniGhostGirl": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "KingCrab": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Plesiosaur": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "TropicalOstrich": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GrassGolem": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GrassGolem_Dark": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SnowPeafowl": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "CubeTurtle": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "CubeTurtle_Neutral": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "LongCat": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "JellyfishGhost": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "ThunderFluffyBird": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "MoonChild": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SamuraiDog": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PoseidonOrca": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SwordCutlassfish": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SwordCutlassfish_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "YakushimaMonster001": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "YakushimaMonster001_Blue": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "YakushimaMonster001_Red": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "YakushimaMonster001_Purple": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "YakushimaMonster001_Pink": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "YakushimaMonster001_Rainbow": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "YakushimaMonster002": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "YakushimaMonster003": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "YakushimaMonster003_Purple": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "YakushimaBoss001": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_YakushimaBoss001": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "YakushimaBoss001_Small": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "RAID_YakushimaBoss001_Green": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "RAID_YakushimaBoss002": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "RAID_YakushimaBoss002_Hand_Left": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "RAID_YakushimaBoss002_Hand_Right": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Quest_Farmer03_SheepBall": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Quest_Farmer03_PinkCat": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GYM_ElecPanda_Otomo": {
         "MaleProbability": -1
       },
       "RAID_YakushimaBoss002_Head": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "RAID_YakushimaBoss002_2": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "RAID_YakushimaBoss002_Hand_Left_2": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "RAID_YakushimaBoss002_Hand_Right_2": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "RAID_YakushimaBoss002_Head_2": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "RAID_YakushimaBoss001_Green_2": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "MummyPal": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "KingSunfish": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "KingSunfish_Thunder": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "MonochromeQueen": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "ElecSnail": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "ElecSnail_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "ElecSnail_Ground": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "LanternButler": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SumoDog": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "VenusFlytrap": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "StrawHatCat": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "CandleWitch": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "FluffyBird": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "FrozenBear": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "DandelionGirl": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "VolcanicTurtle": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "RAID_LegendDeer": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "RAID_LegendDeer_2": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "ClioneTwins": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "DarkFlameFox": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "IceVeilDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "RedFlowerBird": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SleeveRabbit": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "LotusDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BlueSkyDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BlueWoolRabbit": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PandaGirl": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GrassMinotaur": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GrassMinotaur_Ice": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "MonochromeMushroom": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "MedjedBird": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "Mothman": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GhostDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GhostDragon_Fire": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "FlowerPrince": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "WorldTreeDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "KabukiMan": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "DomeArmorDragon": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "RockCheetah": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "ArmorWoodlouse": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "MexicanSalamander": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "LeafBird": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "CuteOrca": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "SnakeQueen": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_KingWhale_otomo": {
-        "MaleProbability": 95
+        "MaleProbability": 5
+      },
+      "BOSS_WorldTreeDragon_otomo": {
+        "MaleProbability": -1
       },
       "PREDATOR_WhiteShieldDragon_Quest": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_FlowerRabbit_Quest": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "POLICE_ThunderDog": {
         "MaleProbability": -1
@@ -2215,49 +2224,100 @@
         "MaleProbability": -1
       },
       "BOSS_ElecPanda_BossRush": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_LilyQueen_BossRush": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_ThunderDragonMan_BossRush": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_Horus_BossRush": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_BlackGriffon_BossRush": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_MoonQueen_BossRush": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_SnowTigerBeastman_BossRush": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "BOSS_BlueSkyDragon_BossRush": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "GrassPanda_Electric_Tower": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "LazyDragon_Electric_Tower": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_Garm_Quest": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_PinkLizard_Quest": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "PREDATOR_Umihebi_Fire_Quest": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "AmaterasuWolf_Dark_Quest_Friend": {
-        "MaleProbability": 95
+        "MaleProbability": 5
       },
       "AmaterasuWolf_Dark_Quest_Enemy": {
-        "MaleProbability": 95
+        "MaleProbability": 5
+      },
+      "BOSS_KingWhale_2": {
+        "MaleProbability": 5
+      },
+      "GYM_WorldTreeDragon_3": {
+        "MaleProbability": 5
+      },
+      "GYM_LilyQueen_otomo": {
+        "MaleProbability": -1
+      },
+      "GYM_ThunderDragonMan_otomo": {
+        "MaleProbability": -1
+      },
+      "GYM_Horus_otomo": {
+        "MaleProbability": -1
+      },
+      "GYM_BlackGriffon_otomo": {
+        "MaleProbability": -1
+      },
+      "GYM_MoonQueen_otomo": {
+        "MaleProbability": -1
+      },
+      "GYM_SnowTigerBeastman_otomo": {
+        "MaleProbability": -1
+      },
+      "GYM_BlueSkyDragon_otomo": {
+        "MaleProbability": -1
+      },
+      "PREDATOR_KingBahamut_Quest_ElectricBoss": {
+        "MaleProbability": 5
+      },
+      "PREDATOR_Horus_Water_Quest_VikingBoss_Capture01": {
+        "MaleProbability": 5
+      },
+      "PREDATOR_MysteryMask_Quest_VikingBoss_Capture02": {
+        "MaleProbability": 5
+      },
+      "PREDATOR_WhiteTiger_Ground_Quest_VikingBoss_Capture03": {
+        "MaleProbability": 5
+      },
+      "PREDATOR_NightBlueHorse_Quest_VikingBoss_Rejoin": {
+        "MaleProbability": 5
+      },
+      "GYM_Horus_otomo_Quest_DesertBoss": {
+        "MaleProbability": -1
+      },
+      "PREDATOR_Manticore_Dark_Quest_VikingBoss_Capture01": {
+        "MaleProbability": 5
+      },
+      "ThunderDragonMan_Quest_ElectricBoss": {
+        "MaleProbability": 5
                     }
 	}
 }

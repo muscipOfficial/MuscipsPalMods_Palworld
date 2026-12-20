@@ -1,0 +1,8 @@
+{
+    "name":"Male_Rarity",
+    "author": [
+        "MuscipOfficial"
+    ],
+    "description": "Sets male pal spawn chance to 5% for any below 100%",
+    "version": "1.1"
+}
